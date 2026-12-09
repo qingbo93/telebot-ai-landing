@@ -1,12 +1,16 @@
 {
-  "version": "1.1.7",
-  "url": "https://qingbojiang.com/telebot-ai-landing/downloads/Telebot-AI-1.1.7.dmg",
-  "sha256": "6f877df74a9812c5102c4e4776767cfbd09b36d577a8bf00daf898a010528c10",
-  "sig": "3nkoTkmWyMLRq3tBkZJp6tAj8kNao+xpu/SFypFXFxUNLau7LX0aJwU1HyUWgpzMmoTYuiWSo5v3iu/BoBhIAA==",
-  "notes": "Fixed: 'Launch at Login' now actually works on Mac — it registers even when the menu bar app isn't running, and the switch reports the real system state.",
-  "published": "2026-11-08",
-  "notes_zh": "修复：“登录时启动”现在真正生效——即使菜单栏应用未运行也会完成注册，开关状态与系统实际注册保持一致。",
+  "version": "1.1.8",
+  "url": "https://qingbojiang.com/telebot-ai-landing/downloads/Telebot-AI-1.1.8.dmg",
+  "sha256": "966f8936d1bc2dc4295e3bb960434cd9a08a5109ecb15f1de38d4811b6d7c0d2",
+  "sig": "bQO/TJH4CxVJokwVJl3GEqaTXKRxgztRDAwuZExWkvimDkozE8xuzNSsGIRB7lk1dnR6MhfUtQ+pVrlQi/IXDw==",
+  "notes": "Fixed: recurring reminders and reports now keep their clock time through daylight-saving changes — 'daily 9am' stays 9am, and existing reminders are corrected automatically.",
+  "published": "2026-12-09",
+  "notes_zh": "修复：重复提醒和定时报告现在能经受夏令时切换——“每天上午9点”始终是9点，已有提醒将自动校正。",
   "changelog": {
+    "v1.1.8": {
+      "en": "Recurring reminders and reports keep their time through daylight saving. Hourly/daily/weekly schedules used to slip an hour when clocks changed — and stayed wrong. They now re-anchor on your wall-clock time: 9:00 stays 9:00 all year, including daily digests, weekly reviews and standing tasks.",
+      "zh": "重复提醒与定时报告从此无惧夏令时切换。此前每当时钟拨动，按小时/天/周重复的任务都会漂移一小时且不再恢复；现在它们锚定你设定的钟点重新排程：全年每一个 9:00 都准时——每日摘要、每周回顾与常设任务同样修复。"
+    },
     "v1.1.6": {
       "en": "Critical: app updates no longer reset macOS Local Network access. The embedded interpreter now keeps a stable identity across builds, so your permission grant survives updates.",
       "zh": "关键修复:应用更新不再重置 macOS 本地网络权限;内嵌解释符跨构建保持同一身份,授权将随更新保留。"
