@@ -1,27 +1,19 @@
 {
-  "version": "1.1.8",
-  "url": "https://qingbojiang.com/telebot-ai-landing/downloads/Telebot-AI-1.1.8.dmg",
-  "sha256": "966f8936d1bc2dc4295e3bb960434cd9a08a5109ecb15f1de38d4811b6d7c0d2",
-  "sig": "bQO/TJH4CxVJokwVJl3GEqaTXKRxgztRDAwuZExWkvimDkozE8xuzNSsGIRB7lk1dnR6MhfUtQ+pVrlQi/IXDw==",
-  "notes": "Fixed: recurring reminders and reports now keep their clock time through daylight-saving changes — 'daily 9am' stays 9am, and existing reminders are corrected automatically.",
-  "published": "2026-12-09",
-  "notes_zh": "修复：重复提醒和定时报告现在能经受夏令时切换——“每天上午9点”始终是9点，已有提醒将自动校正。",
+  "version": "1.1.9",
+  "url": "https://qingbojiang.com/telebot-ai-landing/downloads/Telebot-AI-1.1.9.dmg",
+  "sha256": "9131877853ae5a3a3a21515171efcd7407648bd2cbe8cafd804e9bd064c53937",
+  "sig": "7CwybMr+hp7U4QnqY3bdkqh5WVNGSAUBt3dOPEIcOBPDG+TePUuqjgxwtdcIgsSyJig+Ccg3pTnGPIzFW+aeDA==",
+  "notes": "Reminders are steadier, short follow-ups now use the latest context, and settings are also available through a secure web page.",
+  "published": "2026-12-29",
+  "notes_zh": "提醒更稳定，简短追问现在会使用最新上下文，设置也可通过安全的网页访问。",
   "changelog": {
+    "v1.1.9": {
+      "en": "Short follow-ups now prioritize the immediately preceding exchange. Plain-text reminders can be saved even when model providers are down, and scheduled tasks report provider failures instead of staying silent. A token-protected web settings page is available locally and on a trusted LAN.",
+      "zh": "简短追问现在优先使用最近一轮对话。纯文本提醒即使模型不可用也能保存，定时任务遇到模型失败会明确提示，不再沉默。新增受令牌保护的网页设置，可在本机或受信局域网中打开。"
+    },
     "v1.1.8": {
       "en": "Recurring reminders and reports keep their time through daylight saving. Hourly/daily/weekly schedules used to slip an hour when clocks changed — and stayed wrong. They now re-anchor on your wall-clock time: 9:00 stays 9:00 all year, including daily digests, weekly reviews and standing tasks.",
       "zh": "重复提醒与定时报告从此无惧夏令时切换。此前每当时钟拨动，按小时/天/周重复的任务都会漂移一小时且不再恢复；现在它们锚定你设定的钟点重新排程：全年每一个 9:00 都准时——每日摘要、每周回顾与常设任务同样修复。"
-    },
-    "v1.1.6": {
-      "en": "Critical: app updates no longer reset macOS Local Network access. The embedded interpreter now keeps a stable identity across builds, so your permission grant survives updates.",
-      "zh": "关键修复:应用更新不再重置 macOS 本地网络权限;内嵌解释符跨构建保持同一身份,授权将随更新保留。"
-    },
-    "v1.1.3": {
-      "en": "Trustworthy reminder edits: natural-language \"edit reminder 2\" and \"cancel my reminder\" now force the real tool to run before any reply; only what you asked for changes, and failures are admitted.",
-      "zh": "提醒修改更可信：自然语言说“修改提醒 2”或“取消我的提醒”时，必须先真正执行工具再回复；只修改你要求的部分，失败会如实告知。"
-    },
-    "v1.1.2": {
-      "en": "Your bot now reads X (Twitter) word for word: paste any post link for the exact text, author, date and likes — or ask what an account has been posting lately, read straight from X, newest first. No login, no API key; every result carries its real date, and an account that isn't archived is reported honestly.",
-      "zh": "你的机器人现在能逐字阅读 X（推特）：粘贴任意帖子链接即可获得原文、作者、日期和点赞数；也可以询问某个账号最近发布了什么——直接从 X 读取，最新在前。无需登录，无需 API 密钥；每条结果都标注真实日期，未被收录的账号会如实说明。"
     }
   }
 }
